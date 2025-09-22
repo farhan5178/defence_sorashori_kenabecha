@@ -1,0 +1,375 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Tiro+Bangla:ital@0;1&display=swap');
+
+@import url('https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.6.0/slick.min.css');
+@import url('https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.6.0/slick-theme.min.css');
+
+
+
+body{
+  font-family: "Tiro Bangla", serif;
+  font-size: 14px;
+}
+.bg-blue {
+  background-color: #2166B2	;
+}
+@media (max-width: 1300px) {
+  .container ,.container-lg , .container-md, .container-sm, .container-xl {
+    max-width: 1200px !important;
+    
+  }
+}
+::-webkit-scrollbar{
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-thumb{
+  background: #ccc;
+}
+::-webkit-scrollbar-track{
+  background: transparent;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #999;
+}
+.headerWrapper {
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  
+}
+
+.headerWrapper .top-strip {
+  padding: 8px 0px;
+}
+.headerWrapper .top-strip p{
+  color: white;
+  font-size: 12px;
+  font-weight: 500;
+}
+.headerWrapper .header {
+  width: 100%;
+  height: auto;
+  padding: 25px 0px;
+}
+
+.logoWrapper img {
+  max-width: 100px;  /* ✅ লোগোর সর্বোচ্চ সাইজ */
+  height: auto;      /* ✅ aspect ratio ঠিক থাকবে */
+}
+.headerWrapper .header .part2 .countryDrop{
+  width: 170px;
+  height: 50px;
+  min-width: 170px;
+  color: black;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  border-radius: 7px;
+  
+}
+.headerWrapper .header .part2 .countryDrop{
+  text-align: left;
+  justify-content: flex-start;
+  padding: 15px 15px;
+  
+}
+.headerWrapper .header .part2 .countryDrop .lebel{
+  font-size: 12px !important;
+  color: rgba(0, 0, 0, 4  )!important;
+  line-height: 16px ;
+  
+}
+.headerWrapper .header .part2 .countryDrop .name{
+  font-size: 14px !important;
+  color: #233a95;
+  font-weight: 700  !important;
+  line-height: 16px ;
+  
+}
+.headerWrapper .header .part2 .countryDrop span .ml-auto svg{
+  opacity: 0.7;
+
+}
+ .headerSearch{
+  width: 60%;
+  height: 60px;
+  background-color: #f3f4f7;
+  position: relative;
+  border-radius: 5px;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  padding: 5px;
+
+}
+ .headerSearch input{
+  background: transparent;
+  outline: none;
+  font-size: 15px;
+  color: rgba(0, 0, 0, 8);
+  width: 100%;
+  height: 50px;
+  border: 0px;
+  padding: 0px 20px;
+  
+}
+ .headerSearch button{
+  position: absolute;
+  right: 12px;
+  top: 10px;
+  z-index: 100;
+  min-width: 40px;
+  height: 40px;
+  width: 40px;
+  border-radius: 50%;
+  color: black;
+}
+ .headerSearch button svg{
+  opacity: 0.;
+  font-size: 25px;
+}
+header .part3 .circle{
+  align-items: center;
+  justify-content: center;
+  min-width: 45px;
+  height: 45x;
+  width: 45px;
+  border-radius: 10px;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  color: black;
+}
+header .part3 .circle svg{
+  font-size: 20px;
+  opacity: 0.7;
+}
+.cartTab .price{
+  font-size: 18px;
+  font-weight: 700;
+  color:  rgba(0, 0, 0, 8);
+}
+.cartTab button{
+ 
+  background: #f3f4f7;
+  
+}
+.cartTab button svg{
+   color: red;
+}
+.cartTab .count{
+  position: absolute;
+  top: 0px;
+  right: 0px;
+  min-width: 18px;
+  height: 18px;
+  width: 18px;
+  border-radius: 50%;
+  background-color: rgb(217, 10, 10);
+  color: white;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.locationModal .MuiPaper-elevation {
+  padding: 25px;
+  position: absolute;
+}
+
+.locationModal .countryList{
+  margin-bottom: 0px;
+  max-height: 400px;
+  overflow-x: hidden;
+  overflow-y: scroll;
+  
+}
+.locationModal .countryList li{
+  width: 100%;
+  list-style: none;
+  
+}
+.locationModal .countryList li button{
+  width: 100%;
+  color: black;
+  justify-content: flex-start;
+  padding: 10px 20px;
+}
+
+.locationModal .countryList li button:hover {
+  background: #f1f1f1;
+}
+.locationModal .countryList li button.active{
+  background: #90cde5;
+}
+.locationModal .close_{
+  position: absolute;
+  top:10px;
+  right: 10px;
+  color: black;
+  min-width: 40px;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+
+}
+.locationModal .close_ svg{
+  font-size: 22px;
+}
+
+nav .navPart1{
+  position: relative;
+}
+nav .navPart1 .sidebarNav {
+  width: 100%;
+  max-height: 0;
+  transition: all 0.3s ease-in-out;
+  visibility: hidden;
+  opacity: 0;
+  background: white;
+  position: absolute;
+  top: 100%;
+  left: 0px;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  padding: 0px; /* keep closed clean */
+  overflow: hidden;
+  z-index: 100;
+}
+
+nav .navPart1 .sidebarNav.open {
+  max-height: 500px; /* adjust based on content */
+  opacity: 1;
+  visibility: visible;
+  padding: 15px 0px;
+}
+
+nav .navPart1 .sidebarNav ul li {
+  width: 100%;
+  list-style: none;
+  padding: 0px 15px;
+}
+
+nav .navPart1 .sidebarNav ul li button {
+  color: black !important;
+  width: 100%;
+  justify-content: flex-start;
+}
+
+nav .navPart1 .sidebarNav ul li button:hover {
+  background: transparent;
+}
+
+
+nav .navPart1 .catWrapper{
+  padding-right: 15px;
+  padding-left: 15px;
+}
+nav .navPart2 {
+  max-width: 80%;
+  flex: 0 0 80%;
+}
+nav .allCartTab{
+  background: #2bbef9;
+  padding: 10x 15px;
+  border-radius: 30px;
+  color: white;
+}
+nav .allCartTab p{
+  color: white;
+  
+}
+nav .allCartTab:hover{
+  background: #0d8de1;
+}
+nav .allCartTab .text{
+  font-weight: 700;
+  
+
+}
+  nav .allCartTab .icon1 svg{
+    font-size: 13px;
+  }
+  nav .allCartTab .icon2 svg{
+    font-size: 20px;
+  }
+  .nav .navPart2 ul{
+    margin-bottom: 0px;
+  }
+  .navPart2 ul li{
+    padding-bottom: 20px;
+  }
+  .navPart2 ul li a{
+    text-decoration: none;
+  }
+ .navPart2 ul li a button{
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none; /* underline বাদ */
+  color: rgba(0, 0, 0, 0.6); /* ৮০% অপাসিটি কালো */
+  display: flex;
+  align-items: center; /* vertical alignment */
+  padding: 8px 15px; /* padding যোগ করা */
+  transition: all 0.3s ease-in-out; /* smooth transition */
+  border-radius: 25PX;
+}
+ .navPart2 ul li svg{
+  font-size: 15px;
+ }
+ .navPart2 ul li a:hover{
+  background-color: WHITE;
+  color: #2bbef9;
+ }
+
+  nav .navPart2 ul li{
+    position: relative;
+  } 
+   nav .navPart2 ul li .subMenu{
+    position: absolute;
+    top: 150%;
+    left: 0;
+    min-width: 200px; 
+    background: white;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease-in-out;
+    z-index: 100;
+
+  } 
+  nav .navPart2 ul li .subMenu a{
+    display: block;
+    width: 100%;
+
+  }
+  nav .navPart2 ul li .subMenu button{
+    width: 100%;
+    justify-content: flex-start;
+    border-radius: 0px;
+    text-transform: capitalize;
+    font-weight: 500;
+  }
+  nav .navPart2 ul li .subMenu button:hover{
+    background: #f1f1f1;
+    
+  }
+  nav .navPart2 ul li:hover .subMenu{
+    top: 100%;
+    opacity: 1;
+    visibility: inherit;
+  }
+
+.homeBannerSection {
+  position: relative;
+  overflow: hidden;
+}
+
+.homeBannerSection *{
+  outline: none;
+}
+.homeBannerSection .slick-arrwos {
+  position: absolute;
+  top: 45%;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.homeBannerSection .slick-arrwos .slick-next{
+  left: 0px;
+
+}

@@ -4,7 +4,10 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Home from "./Pages/Home/index";
 import Header from "./Components/Header";
 import React, { createContext, useState, useEffect } from "react";  
-import axios from "axios";                                                                      
+import axios from "axios";   
+import "slick-carousel/slick/slick.css";
+import "slick-carousel/slick/slick-theme.css";
+
 
 
 const MyContext = createContext();

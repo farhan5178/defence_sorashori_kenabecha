@@ -15,6 +15,7 @@ const HomeBanner = () => {
     slidesToShow: 1,
     slidesToScroll: 1,
     arrows: true,
+    autoplay: true,
   };
   return (
     <div className="homeBannerSection">

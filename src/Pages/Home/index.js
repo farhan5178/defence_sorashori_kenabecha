@@ -69,7 +69,7 @@ const Home = () => {
       সব দেখুন <IoMdArrowForward className="" />
     </Button>
   </div>
-    <div className="product_row w-100 mt-4">
+    <div className="product_row w-100 mt-2">
      <Swiper
       slidesPerView={4}
       spaceBetween={0}

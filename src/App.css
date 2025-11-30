@@ -12,8 +12,9 @@
 
 body{
   font-family: "Tiro Bangla", serif;
-  font-size: 14px;
+  font-size: 15px;
   overflow-x: hidden;
+
 }
 .bg-blue {
   background-color: #2166B2	;
@@ -27,12 +28,17 @@ body{
 .badge{
   display: inline-block;
   padding: 7px 10px;
+  border-radius: 20px;
 }
 
 .badge.bg-success{
   background: #e5f8ed !important;
   color: #16b858!important;
 
+}
+.btn-blue  svg{
+  font-size: 22px !important;
+  margin-right: 8px;
 }
 
 .btn-blue {
@@ -48,6 +54,7 @@ body{
   border-radius: 35px !important;
 }
 
+
 /* Hover effect */
 .btn-blue:hover {
   background-color: #1a2f75 !important; /* slightly darker on hover */
@@ -58,6 +65,7 @@ body{
 .btn-big {
   padding: 6px 18px !important; /* ছোট padding */
   font-size: 13px !important;   /* ছোট font */
+  font-weight: bold !important;
 }
 .btn-round {
   border-radius: 30px !important;
@@ -69,6 +77,15 @@ body{
 .btn-sml svg{
   font-size: 20px !important;
  
+}
+.bg-red{
+  color:#ed174a;
+}
+.text-red{
+  color:#ed174a;
+}
+.text-blue{
+  color: #2166B2	!important;
 }
 
 
@@ -597,10 +614,10 @@ nav .allCartTab .text{
   margin-right: 10px;
 }
 .info .oldPrice .lg{
-  font-size: 20px;
+  font-size: 20px !important;
 }
 .info .netPrice{
-  font-size: 16px;
+  font-size: 16px !important;
   font-weight: bold;
   
 } 
@@ -1193,4 +1210,202 @@ opacity: 1 !important ;
 .productItem.two,
 .productItem.one {
   margin-bottom: 20px;
+}
+.section{
+  padding: 45px 0px ;
+
+}
+.productDetails h2.hd{
+  font-size: 25px;
+}
+.productDetails h3.hd{
+  font-size: 18px !important;
+}
+.productDetails .oldPrice{
+  font-size: 20px;
+}
+.productDetails .netPrice{
+  font-size: 22px;
+  
+}
+.productSize {
+  width: 100%;
+  height: auto;
+  padding: 25px 0;
+}
+
+.productSize ul li {
+  margin-right: 10px !important;
+  display: inline-block;
+}
+
+.productSize ul li a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5px 10px !important;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  border-radius: 5px !important;
+  cursor: pointer;
+  text-decoration: none !important;
+  color: #333; /* পূর্বের অজানা '☐ meee' ঠিক করা */
+  font-size: 14px !important;
+  transition: all 0.2s ease-in-out;
+}
+
+.productSize ul li a.active {
+  background-color: #2166B2  !important; /* হরিতাভ রঙ */
+  color: #fff !important; /* পূর্বের 'lufff' ঠিক করা */
+}
+.productDetails .btn-circle {
+  min-width: 40px !important;
+  width: 40px !important;
+  height: 40px !important;
+  border-radius: 50% !important;
+  background: #edeef5 !important;
+  border: 1px solid rgba(0, 0, 0, 0.1) !important;
+  color: black !important; /* আইকন কালার */
+  padding: 5px !important;
+}
+
+.productDetails .btn-circle svg {
+  color: black !important;
+  opacity: 0.8;
+  font-size: 18px;
+}
+/* Container Logic */
+.detailsContainer {
+    background-color: #fafafa; 
+    border-radius: 20px;
+    padding: 30px;
+    margin-top: 30px;
+}
+
+/* Tab Buttons (ছোট সাইজ) */
+.btn-tab {
+    border-radius: 30px !important;
+    border: 1px solid #ddd !important;
+    color: #000 !important;
+    text-transform: capitalize !important;
+    
+    /* সাইজ ছোট রাখা হয়েছে */
+    padding: 5px 18px !important; 
+    font-size: 13px !important; 
+    
+    font-weight: 600 !important;
+    background: transparent !important;
+   
+}
+
+/* ✅ Active Tab Style (আপনার দেওয়া নতুন কালার #2166B2) */
+.btn-tab.active {
+    background: #2166B2 !important;  /* NEW COLOR */
+    color: #fff !important;
+    border-color: #2166B2 !important; /* NEW COLOR */
+}
+
+/* হোভার এফেক্ট */
+.btn-tab:hover {
+    border-color: #2166B2 !important; /* বর্ডার নতুন কালার হবে */
+    color: #000 !important;           /* লেখা কালোই থাকবে */
+    background: #eef5fc !important;   /* হালকা ব্যাকগ্রাউন্ড */
+}
+
+/* একটিভ বাটনে হোভার করলে একটু গাঢ় হবে */
+.btn-tab.active:hover {
+    background: #1a5494 !important; /* #2166B2 এর একটু গাঢ় ভার্সন */
+    color: #fff !important;
+}
+
+/* Content Text */
+.tabContent p {
+    font-size: 14px;
+    line-height: 25px;
+    color: #555;
+}
+.tabContent table th {
+    font-weight: 500 !important; /* আগে ছিল bold (700), এখন মিডিয়াম (500) করা হলো */
+    color: #000; /* কালার কালো রাখা হলো */
+}
+.cartPage .table thead th {
+    background-color: #ececec !important;
+}
+.cartPage .table thead th{
+  border: 0px !important;
+}
+.cartPage .table thead th:first-child{
+  border-top-left-radius: 10px !important;
+  border-bottom-left-radius: 10px !important;
+}
+.cartPage .table thead th:last-child{
+  border-top-right-radius: 10px !important;
+  border-bottom-right-radius: 10px !important;
+}
+a:hover {
+  text-decoration: none;
+}
+.cartItemimgWrapper{
+  width: 280px;
+}
+.cartItemimgWrapper .imgWrapper{
+width: 100px;
+  overflow: hidden;
+}
+.cartItemimgWrapper .info a :hover{
+  text-decoration: none;
+
+
+}
+.cartItemimgWrapper .info h6{
+  color: rgb(65, 61, 61);
+  font-weight: bold;
+  
+
+}
+.cartItemimgWrapper .info h6:hover{
+  color: #ed174a;
+}
+.remove{
+  cursor: pointer;
+
+}
+.remove svg{
+  font-size: 30px;
+  
+ 
+}
+.remove svg:hover{
+  
+  color: red;
+ 
+}
+.cartPage .quantityDrop button{
+  zoom: 75% !important;
+
+}
+.cartPage table th, .cartPage table td{
+  vertical-align: middle !important;
+}
+ .cartPage  .table td, .cartPage  .table th{
+  border-top: 0px !important;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1) !important;
+
+ }
+.cartPage table tbody tr:hover td {
+    background: #fafafa !important;
+}
+.cartDetails{
+ 
+  border-radius: 7px !important;
+
+}
+.cartDetails h4{
+  font-size: 16px;
+  padding-bottom: 15px;
+  font-weight: 800 !important;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+
+}
+.cartDetails span{
+
 }

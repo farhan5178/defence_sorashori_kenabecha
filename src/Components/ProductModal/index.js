@@ -6,25 +6,22 @@ import { CiHeart } from "react-icons/ci";
 import { IoIosGitCompare } from "react-icons/io";
 import { IoCloseOutline } from "react-icons/io5";
 import QuantityBox from "../QuantityBox";
-import Zoom from "react-medium-image-zoom";
+import { BsCartPlusFill } from "react-icons/bs";
+
+
 import "react-medium-image-zoom/dist/styles.css";
-import { Swiper, SwiperSlide } from "swiper/react";
-import { Navigation, Thumbs } from "swiper/modules";
+
 import "swiper/css";
 import "swiper/css/navigation";
 import "swiper/css/thumbs";
+import ProductZoom from "../ProductZoom";
 
 const ProductModal = ({ open, onClose }) => {
-  const [thumbsSwiper, setThumbsSwiper] = useState(null);
+
 
   
 
-  const productImages = [
-    "https://klbtheme.com/bacola/wp-content/uploads/2021/04/product-image-62-768x691.jpg",
-    "https://klbtheme.com/bacola/wp-content/uploads/2021/04/product-image2-47-768x691.jpg",
-    "https://klbtheme.com/bacola/wp-content/uploads/2021/04/product-image3-35-768x691.jpg",
-  ];
-
+ 
   return (
     <Dialog open={open} className="productModal" onClose={onClose} maxWidth="lg">
       <Button className="close_" onClick={onClose}>
@@ -51,45 +48,7 @@ const ProductModal = ({ open, onClose }) => {
         {/* Left: Images */}
         <div className="col-md-5">
                 
-         <div className="productZoom position-relative">
-          <div className="badge bg-primary">23%</div>
-           <Swiper
-            modules={[Navigation, Thumbs]}
-            navigation
-            thumbs={{ swiper: thumbsSwiper }}
-            className="zoomSlider zoomSliderBig"
-          >
-            {productImages.map((img, i) => (
-              <SwiperSlide key={i}>
-                <div className="item productZoom">
-                  <Zoom>
-                    <img src={img} className="img-fluid w-100" alt={`product-${i}`} />
-                  </Zoom>
-                </div>
-                
-              </SwiperSlide>
-            ))}
-          </Swiper>
-         </div>
-
-          {/* Thumbnail Slider */}
-          <Swiper
-            onSwiper={setThumbsSwiper}
-            modules={[Thumbs]}
-            spaceBetween={10}
-            slidesPerView={3}
-            watchSlidesProgress
-            className="zoomSlider mt-2"
-          >
-            {productImages.map((img, i) => (
-              <SwiperSlide key={i}>
-                <div className="item productZoom">
-
-                  <img src={img} className="img-fluid" alt={`thumb-${i}`} />
-                </div>
-              </SwiperSlide>
-            ))}
-          </Swiper>
+       <ProductZoom />
         </div>
 
         {/* Right side details */}
@@ -111,7 +70,7 @@ const ProductModal = ({ open, onClose }) => {
           <QuantityBox />
 
             <Button className="btn-blue btn-lg btn-big btn round ms-3">
-              Add to Cart
+              <BsCartPlusFill />কার্টে যুক্ত করুন
             </Button>
             </div>
             <div className="d-flex align-items-center mt-4 actions">

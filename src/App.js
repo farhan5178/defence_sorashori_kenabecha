@@ -9,6 +9,10 @@ import axios from "axios";
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
 import Footer from "./Components/Footer";
+import ProductDetails from "./Pages/ProductDetails";
+import Rating from '@mui/material/Rating';
+import Cart from "./Pages/Cart";
+
 
 
 
@@ -42,6 +46,9 @@ function App() {
         <Routes>
           <Route path="/" exact={true} element={<Home />} />
            <Route path="/cat/:id" exact={true} element={<Listing />} /> {/* exact={true} not needed in react-router v6 */}
+          <Route path="/product/:id" exact={true} element={<ProductDetails />} />
+          <Route path="/cart" exact={true} element={<Cart />} />
+
         </Routes>
         <Footer />
       </MyContext.Provider>
